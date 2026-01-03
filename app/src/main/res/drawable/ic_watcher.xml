@@ -1,0 +1,13 @@
+<!-- res/drawable/ic_folder.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="640"
+    android:viewportHeight="640">
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M455.4,167.5 L416.8,167.5 L416.8,277.2 L455.4,277.2 L455.4,167.5 z
+        M349.2,167 L310.6,167 L310.6,276.8 L349.2,276.8 L349.2,167 z
+        M185,64 L88.5,155.4 L88.5,484.6 L204.3,484.6 L204.3,576 L300.8,484.6 L378.1,484.6 L551.9,320 L551.9,64 L185,64 z
+        M513.3,301.8 L436.1,374.9 L358.9,374.9 L291.3,438.9 L291.3,374.9 L204.4,374.9 L204.4,100.6 L513.3,100.6 L513.3,301.8 z" />
+</vector>
